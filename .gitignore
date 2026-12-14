@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+state/
+exports/
+*.sqlite*
+*.zip
+client_secret*.json
+*credentials*.json
+*token*.json
+build/
+dist/
+config.local.yaml

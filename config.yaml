@@ -1,0 +1,18 @@
+username: letterboxd-user
+timezone: America/New_York
+database: state/films.sqlite
+exports: exports
+plus_adjustment: 0.25
+prior_strength: 5
+saturation: 30
+weights: [0.40, 0.25, 0.20, 0.10, 0.05]
+actor_weights: [0.40, 0.10, 0.25, 0.10, 0.05]
+actor_contemporary_years: 5
+actor_praise_bonus: 0.15
+subscriptions: [Max, Amazon Prime Video, Apple TV+]
+region: US
+allow_ads: false
+allow_rewatches: false
+seasonal_genres:
+  10: Horror
+bulk_interval_days: 28
